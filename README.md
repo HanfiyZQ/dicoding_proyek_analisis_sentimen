@@ -2,7 +2,7 @@
 
 Proyek ini bertujuan untuk mengklasifikasikan sentimen pengguna terhadap aplikasi **Blibli (com.gdn.blibli.mta)** berdasarkan review dari **Google Play Store**, menggunakan machine learning dan deep learning.
 
-> ✅ Proyek ini merupakan bagian dari Machine Learning Engineer Path by Dicoding Indonesia, khususnya dalam course Belajar Fundamental Deep Learning.
+> ✅ Proyek ini merupakan bagian dari **Machine Learning Engineer Path by Dicoding Indonesia**, khususnya dalam course **Belajar Fundamental Deep Learning**.
 
 ---
 
