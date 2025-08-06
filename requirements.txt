@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+gensim
+tensorflow
+nltk
+joblib
+emoji
+matplotlib
+seaborn
